@@ -55,6 +55,8 @@ Click Add, check that DICRA STAC is listed under Active sources, then click OK. 
 
 The DiCRA collections now appear in the collections list with DICRA STAC after their names.
 
+If you see a connection error or the DICRA STAC collections do not appear under Collections in the right-hand panel, restart QGIS.
+
 ![Adding the DiCRA STAC URL](images/4.ADD_DICRA_STAC_URL.png)
 
 ### Step 5. Choose an area, a collection and dates
